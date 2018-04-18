@@ -1,5 +1,8 @@
 Welcome to the LED_Signboard wiki!
 
+LED_Signboardについての詳細な情報を提供するためのWikiです。  
+LED_Signboardの概要については、[Readme.md](https://github.com/h-nari/LED_Signboard/Readme.md)を御覧ください。
+
 - [[必要なハードウェア|Hardware]]
 - [[インストール|Install]]
 - [[使用説明書|Manual]]

@@ -7,7 +7,7 @@ LED_Signboardプログラムのインストール方法を説明します。
 
 お使いのPCに、Arduinoがインストールされていなければ、
 [Arduino - Software](https://www.arduino.cc/en/Main/Software)
-のページから、Arduino-IDEをダウンロード、インストールして下さい。  
+のページから、Arduino-IDEをダウンロード、インストールして下さい。
 versionは、1.8以降のものにして下さい。最新のもので問題ないはずです。
 
 ## esp8266/Arduinoのインストール

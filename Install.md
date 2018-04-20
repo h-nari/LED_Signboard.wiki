@@ -36,6 +36,29 @@ LED_Signboardは、しばらく、頻繁な更新が予想されますので、
 - [GitHubからダウンロードする方法](http://www.humblesoft.com/wiki/?GitHub%E3%81%8B%E3%82%89%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 
 ## ライブラリのインストール
+
+LED_Signboardをコンパイルするには、以下のArduino用ライブラリをインストールする必要があります。  
+(各ライブラリのGitHubページにリンクが張ってあります)
+
+- [Adafruit-GFX-Library](https://github.com/adafruit/Adafruit-GFX-Library) (Library Manager対応)
+- [FsHandler](https://github.com/h-nari/FsHandler)
+- [Humblesoft_LedMat](https://github.com/h-nari/Humblesoft_LedMat)
+- [Humblesoft_GFX](https://github.com/h-nari/Humblesoft_GFX)
+- [Fontx](https://github.com/h-nari/Fontx)
+
+ライブラリをインストールするには、 以下の3つの方法があります。
+
+- Arduino-IDEライブラリ・マネージャを使う方法、
+- zipファイルをダウンロードしてインストールする方法
+- git clone でインストールする方法
+
+例によって、gitを使用すると更新が楽なので、可能であればgitでインストールする方法をお勧めします。  
+また、Arduino-IDEのライブラリ・マネージャでのインストール可能なのはAdafruit-GFX-Libraryだけです。
+
+ライブラリ・インストール方法の詳しい説明は、
+[Arduinoライブラリのインストール](http://www.humblesoft.com/wiki/?Arduino%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+を御覧ください。
+
 ## conf.h の編集
 ## コンパイル＆書込
 ## microSD cardの準備

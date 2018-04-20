@@ -71,8 +71,30 @@ LED_Signboardディレクトリに 設定ファイルを conf.h という名前�
 
 + conf.h の内容についての説明は [conf.h解説](conf.h解説)を御覧ください
 
-
-
-
 ## コンパイル＆書込
+
++ LED_Signboardディレクトリにある LED_Signboard.ino ファイルを Arduino-IDEで開きます。
++ Arduino-IDEのメニュー　** ツール ** で、ボードの設定が正しいか確認します。
+  - (参考) [ESP8266 Arduinoのインストール](http://www.humblesoft.com/wiki/?ESP8266%20Arduino%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
++ HSES-LMC1とPCを接続し、 HSES-LMC1に電源を供給します。
+  - (参考) [HSES-LMC1にプログラムを書き込む方法](http://www.humblesoft.com/wiki/?HSES-LMC1%E3%81%AB%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%82%92%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%82%80%E6%96%B9%E6%B3%95)
+  - (参考) [接続/ HSES-LMC1/ 製品情報/ ハンブルソフト](http://www.humblesoft.com/products/HSES-LMC/linkup.html)
++ HSES-LMC1に接続されているUSBシリアルアダプタのポートを Arduino-IDEのメニュー → ツール → シリアルポート に指定します。
++ Arduino-IDE の「マイコンボードに書き込む」ボタンをクリックします。
+  - ボタンが分かりにくければ、メニュー　→ スケッチ → マイコンボードに書き込む　、または Ctrl + U キーの押下でもかまいません。
+  - プログラムのコンパイル後、書込が行なわれます。
+  - コンパイル時にエラーが出た場合、 以下のことを確認してみて下さい。
+    - 全てのライブラリ(6個)のインストールができているか
+    - ボードの設定に間違いはないか
+  - プログラムの書込でエラーが出た場合、以下のことを確認してください。
+    - HSES-LMC1に電源が供給されているか
+    - HSES-LMC1とPCの接続は正しいか
+    - Arduino-IDEの メニュー → ツール → シリアルポート の指定は正しいか
+    - HSES-PROG以外のUSBシリアル・アダプタを使用している場合
+      - 結線は正しいか
+      - プログラム書き込みモードになっているか
+      - (参考)[HSES-LMC1にプログラムを書き込む方法](http://www.humblesoft.com/wiki/?HSES-LMC1%E3%81%AB%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%82%92%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%82%80%E6%96%B9%E6%B3%95)
+  - それでもエラーの原因がわからない場合、[ハンブルソフト・サポート掲示板](http://www.humblesoft.com/bbs/c-board.cgi)で質問して下さい。
+    - Arduino-IDEのログ、ボードの設定、画面コピーなどがあると原因調査が捗ります。
+
 ## microSD cardの準備

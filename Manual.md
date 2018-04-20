@@ -8,9 +8,9 @@ LED_Signboardの使用方法を説明します。
 - [設定画面](ConfigPage)
 - [一覧画面](ListPage)
 - [編集画面](EditPage)
-  - [共通設定](CommonSetting)
-  - [スタティック・テキスト](StaticText)
-  - [スクロール・テキスト](ScrollText)
+  - [メッセージ共通設定](Message_common_setting)
+  - [スタティック・テキスト・メッセージ](Static_text_message)
+  - [スクロール・テキスト・メッセージ](Scroll_text_message)
 
 ご不明な点、わかりにくい点があれば
 [質問方法](Ask_question)を御覧ください。

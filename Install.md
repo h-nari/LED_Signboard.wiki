@@ -60,5 +60,19 @@ LED_Signboardをコンパイルするには、以下のArduino用ライブラリ
 を御覧ください。
 
 ## conf.h の編集
+
+LED_Signboardディレクトリに 設定ファイルを conf.h という名前で作成します。　　
+手順は、
+
++ エキスプローラ等で conf.h-sample というファイルをコピーし、 conf.h という名前にする。
++ エディタ（メモ帳でも可）で、 conf.hを開き、　内容をお使いの環境に合わせて変更する。
+　　- Arduino-IDEで LED_Signboard.inoファイルを開いて、修正することも可能です。
+　　- 少なくとも、 WIFI_SSIDとWIFI_PASSWDの設定は行って下さい。
+
++ conf.h の内容についての説明は [conf.h解説](conf.h解説)を御覧ください
+
+
+
+
 ## コンパイル＆書込
 ## microSD cardの準備

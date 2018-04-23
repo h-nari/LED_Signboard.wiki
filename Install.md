@@ -35,18 +35,8 @@ esp8266/ArduinoはArduino-IDEで、esp8266用のプログラムを
 ## ソースファイルのダウンロード
 
 [GitHubのLED_Signboardのページ](https://github.com/h-nari/LED_Signboard)から
-LED_Signboardのソースファイルをダウンロードします。　　
+LED_Signboardのソースファイルをgitでダウンロードします。　　
 
-GitHubからファイルをダウンロードするには,以下の２つの方法があります。
-
-- zip ファイルでダウンロード
-- git clone
-
-zipの方がお手軽ですが、 gitの方には更新が楽という利点があります。
-LED_Signboardは、しばらく、頻繁な更新が予想されますので、
-可能であれば git cloneでのダウンロードをお勧めします。
-
-参考:
 - [GitHubからダウンロードする方法](http://www.humblesoft.com/wiki/?GitHub%E3%81%8B%E3%82%89%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 
 ## ライブラリのインストール

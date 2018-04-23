@@ -6,3 +6,6 @@
 \-\- [設定](ConfigPage)  
 \-\- [メッセージ一覧](ListPage)  
 \-\- [メッセージ編集](EditPage)  
+\-\-\- [メッセージ共通設定](Message_common_setting)
+\-\-\- [静止テキスト・メッセージ](Static_text_message)
+\-\-\- [スクロール・テキスト・メッセージ](Scroll_text_message)

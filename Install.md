@@ -10,6 +10,20 @@ LED_Signboardプログラムのインストール方法を説明します。
 のページから、Arduino-IDEをダウンロード、インストールして下さい。
 versionは、1.8以降のものにして下さい。最新のもので問題ないはずです。
 
+## gitのインストール
+
+これ以降のインストール作業で git というプログラムを使用しますので、
+お使いのPCにgit がインストールされていない場合、インストールして下さい。
+
+- (参考) [gitとは](http://www.humblesoft.com/wiki/?git%E3%81%A8%E3%81%AF)
+- (参考) [Git - Gitのインストール](https://git-scm.com/book/ja/v2/%E4%BD%BF%E3%81%84%E5%A7%8B%E3%82%81%E3%82%8B-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+
+お使いのPCがWindowsの場合、以降の説明では Git for Windows を使用するものとして説明を行います。  
+下のリンクに飛ぶと、Git for Windowsのダウンロードが始まりますので、
+必要な方はダウンロードし、インストールを行って下さい。
+
+- [Git - Downloading Package](https://git-scm.com/download/win)
+
 ## esp8266/Arduinoのインストール
 
 esp8266/ArduinoはArduino-IDEで、esp8266用のプログラムを

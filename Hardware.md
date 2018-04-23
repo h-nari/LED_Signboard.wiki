@@ -11,3 +11,5 @@
 　　- [HSES-PROG](http://www.humblesoft.com/products/HSES-PROG/index.html)
 - microSDカード
   - 特に大容量である必要はありません。
+
+- [Chrome](https://www.google.co.jp/chrome/)あるいは[Firefox](https://www.mozilla.org/ja/firefox/)が動作するPC

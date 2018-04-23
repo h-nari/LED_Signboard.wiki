@@ -50,16 +50,8 @@ LED_Signboardをコンパイルするには、以下のArduino用ライブラリ
 - [Humblesoft_GFX](https://github.com/h-nari/Humblesoft_GFX)
 - [Fontx](https://github.com/h-nari/Fontx)
 
-ライブラリをインストールするには、 以下の3つの方法があります。
-
-- Arduino-IDEライブラリ・マネージャを使う方法、
-- zipファイルをダウンロードしてインストールする方法
-- git clone でインストールする方法
-
-例によって、gitを使用すると更新が楽なので、可能であればgitでインストールする方法をお勧めします。  
-また、Arduino-IDEのライブラリ・マネージャでのインストール可能なのはAdafruit-GFX-Libraryだけです。
-
-ライブラリ・インストール方法の詳しい説明は、
+gitでインストールしましょう。
+具体的な説明は、
 [Arduinoライブラリのインストール](http://www.humblesoft.com/wiki/?Arduino%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 を御覧ください。
 
@@ -70,8 +62,8 @@ LED_Signboardディレクトリに 設定ファイルを conf.h という名前�
 
 + エキスプローラ等で conf.h-sample というファイルをコピーし、 conf.h という名前にする。
 + エディタ（メモ帳でも可）で、 conf.hを開き、　内容をお使いの環境に合わせて変更する。
-　　- Arduino-IDEで LED_Signboard.inoファイルを開いて、修正することも可能です。
-　　- 少なくとも、 WIFI_SSIDとWIFI_PASSWDの設定は行って下さい。
+  - Arduino-IDEで LED_Signboard.inoファイルを開いて、修正することも可能です。
+  - 少なくとも、 WIFI_SSIDとWIFI_PASSWDの設定は行って下さい。
 
 + conf.h の内容についての説明は [conf.h解説](conf.h解説)を御覧ください
 

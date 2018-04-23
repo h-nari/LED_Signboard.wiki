@@ -1,3 +1,8 @@
 [Wikiトップ](Home)  
 \- [インストール方法](Install)  
 \- [使用説明書](Manual)  
+\-\- [起動](PowerOn)  
+\-\- [ブラウザで接続](Access_via_browser)  
+\-\- [設定](Setting)  
+\-\- [メッセージ一覧](List)  
+\-\- [メッセージ編集](Edit)  

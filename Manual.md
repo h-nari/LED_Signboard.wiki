@@ -2,7 +2,7 @@
 
 LED_Signboardの使用方法を説明します。  
 LED_Signboardの概要については[README.md](https://github.com/h-nari/LED_Signboard/blob/master/README.md)
-を御覧ください。 
+を御覧ください。  
 インストール方法は[こちらのページ](Install)を御覧ください。
 
 - [起動](PowerOn)

@@ -6,6 +6,7 @@
 \- [使用説明書](Manual)  
 \-\- [起動](PowerOn)  
 \-\- [ブラウザで接続](Access_via_browser)  
+\-\- [ツールバー](Toolbar)  
 \-\- [設定](ConfigPage)  
 \-\- [メッセージ一覧](ListPage)  
 \-\- [メッセージ編集](EditPage)  

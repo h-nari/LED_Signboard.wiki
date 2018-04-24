@@ -2,6 +2,7 @@
 \- [必要なハードウェア](Hardware)   
 \- [[動作の仕組|Mechanism]]  
 \- [インストール方法](Install)  
+\- [更新](Update)   
 \- [使用説明書](Manual)  
 \-\- [起動](PowerOn)  
 \-\- [ブラウザで接続](Access_via_browser)  

@@ -1,5 +1,6 @@
 [Wikiトップ](Home)  
 \- [必要なハードウェア](Hardware)   
+\- [[動作の仕組|Mechanism]]  
 \- [インストール方法](Install)  
 \- [使用説明書](Manual)  
 \-\- [起動](PowerOn)  

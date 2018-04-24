@@ -15,4 +15,4 @@ LED_Signboardの概要については[README.md](https://github.com/h-nari/LED_S
   - [スクロール・テキスト・メッセージ](Scroll_text_message)
 
 ご不明な点、わかりにくい点があれば
-[質問方法](Ask_question)を御覧ください。
+[質問方法](Question)を御覧ください。

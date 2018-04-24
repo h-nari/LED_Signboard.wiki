@@ -6,5 +6,6 @@ LED_Signboardの概要については、[Readme.md](https://github.com/h-nari/LE
 - [[必要なハードウェア|Hardware]]
 - [[動作の仕組|Mechanism]]
 - [[インストール|Install]]
+- [[更新|Update]]
 - [[使用説明書|Manual]]
 

@@ -7,6 +7,7 @@ LED_Signboardの概要については[README.md](https://github.com/h-nari/LED_S
 
 - [起動](PowerOn)
 - [ブラウザで接続](Access_via_browser)
+- [ツールバー](Toolbar)
 - [設定画面](ConfigPage)
 - [一覧画面](ListPage)
 - [編集画面](EditPage)

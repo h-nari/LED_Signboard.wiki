@@ -13,6 +13,8 @@ conf.h は、LED_Signboard プログラムの動作を設定するファイル�
 お使いのWiFi環境に合わせて設定する必要があります。  
 他は、変更しなくても使用は可能です。
 
+    #define USE_NETWORK 1   // 0:networkを使用しない, 1:networkを使用する
+    #if USE_NETWORK
     #define USE_FIX_IP 0    // 固定IPを使用
     #define USE_AUTH 0      // アクセスするのにユーザ名/パスワードが必要になる
     #define USE_SDFS 0      // SDカードの内容の参照・アップロード等を
@@ -39,9 +41,21 @@ conf.h は、LED_Signboard プログラムの動作を設定するファイル�
     #define OTA_PORT    　　　　8266
     #endif
 
+    #endif /* USE_NETWORK */
+
 ##　設定項目の説明
 
 conf.hの各設定項目について、説明します。
+
+### USE_NETWORK
+
+この値を0にすると、WiFi接続を使用しません。  
+当然 Web経由のメッセージ編集機能も使用できません。  
+WiFiが使用できない環境で、編集はできなくても良いが
+表示は行いたい、というような場合に0にしてください。
+
+1にしていても、WiFi接続ができなければ
+自動的に表示のみを行うモードになります。
 
 ### WIFI_SSID, WIFI_PASSWORD
 
